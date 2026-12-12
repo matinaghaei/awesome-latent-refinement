@@ -41,7 +41,9 @@ A paper should be added only if it satisfies all of the following:
 
 ## 🕰️ Ordering
 
-Within each subsection, papers should be ordered **chronologically**, from older to newer.
+Order papers within each topic **newest first**, by the date they first became publicly available (for arXiv papers, use the first posting date).
+
+Where a topic has year headings, list the newest year first and keep **Earlier** last. Within each group, list the newest papers first.
 
 ## 🎨 Badge Guide
 
