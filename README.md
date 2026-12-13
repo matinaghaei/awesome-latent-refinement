@@ -77,9 +77,13 @@ Architectures explicitly designed to perform reasoning through iterative latent-
 
 - **LRT**: "Latent Recurrent Thoughts: Recurrent Refinement of Proposed Latents for Reasoning with Frozen LLMs". [![arXiv](https://img.shields.io/badge/arXiv-2609.01117-b31b1b.svg)](https://arxiv.org/abs/2609.01117) [![Paper](https://img.shields.io/badge/Paper-ACL-blue.svg)](https://aclanthology.org/2026.findings-emnlp.578/) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/czl-david/latent-recurrent-thoughts)
 
+- **When Does Recurrence Become an Algorithm? Convergence Selection in Weight-Tied Looped Transformers**. [![arXiv](https://img.shields.io/badge/arXiv-2607.20594-b31b1b.svg)](https://arxiv.org/abs/2607.20594)
+
 - **EqR**: "Equilibrium Reasoners: Learning Attractors Enables Scalable Reasoning". [![arXiv](https://img.shields.io/badge/arXiv-2605.21488-b31b1b.svg)](https://arxiv.org/abs/2605.21488) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/locuslab/EqR)
 
 - **One Step Forward and K Steps Back: Better Reasoning with Denoising Recursion Models**. [![arXiv](https://img.shields.io/badge/arXiv-2604.18839-b31b1b.svg)](https://arxiv.org/abs/2604.18839) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/wwwwwwwwz/DenoisingRecursionModels)
+- **Thinking Deeper, Not Longer: Depth-Recurrent Transformers for Compositional Generalization**. [![arXiv](https://img.shields.io/badge/arXiv-2603.21676-b31b1b.svg)](https://arxiv.org/abs/2603.21676)
+
 - **Recursive Inference Machines for Neural Reasoning**. [![arXiv](https://img.shields.io/badge/arXiv-2603.05234-b31b1b.svg)](https://arxiv.org/abs/2603.05234)
 - **SE-RRM**: "Symbol-Equivariant Recurrent Reasoning Models". [![arXiv](https://img.shields.io/badge/arXiv-2603.02193-b31b1b.svg)](https://arxiv.org/abs/2603.02193) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/ml-jku/SE-RRM)
 - **Tiny Recursive Reasoning with Mamba-2 Attention Hybrid**. [![arXiv](https://img.shields.io/badge/arXiv-2602.12078-b31b1b.svg)](https://arxiv.org/abs/2602.12078)
@@ -94,6 +98,10 @@ Architectures explicitly designed to perform reasoning through iterative latent-
 - **HRM**: "Hierarchical Reasoning Model". [![arXiv](https://img.shields.io/badge/arXiv-2506.21734-b31b1b.svg)](https://arxiv.org/abs/2506.21734) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/sapientinc/HRM)
 
 #### Earlier
+
+- **Looped Transformers for Length Generalization**. [![arXiv](https://img.shields.io/badge/arXiv-2409.15647-b31b1b.svg)](https://arxiv.org/abs/2409.15647) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/UW-Madison-Lee-Lab/looped-tf) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=2edigk8yoU) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://sites.google.com/wisc.edu/looped-transformers-for-lengen/home)
+
+- **Looped Transformers are Better at Learning Learning Algorithms**. [![arXiv](https://img.shields.io/badge/arXiv-2311.12424-b31b1b.svg)](https://arxiv.org/abs/2311.12424) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/Leiay/looped_transformer) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=HHbRxoDTxE)
 
 - **End-to-end Algorithm Synthesis with Recurrent Networks: Logical Extrapolation Without Overthinking**. [![arXiv](https://img.shields.io/badge/arXiv-2202.05826-b31b1b.svg)](https://arxiv.org/abs/2202.05826) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=PPjSKy40XUB) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/aks2203/deep-thinking)
 
@@ -114,15 +122,11 @@ Language models that reuse internal computation (e.g., via loops or recurrent de
 
 - **RecurTrace**: "RecurTrace: Adaptive Latent Reasoning with Loop-Time Memory". [![arXiv](https://img.shields.io/badge/arXiv-2609.03379-b31b1b.svg)](https://arxiv.org/abs/2609.03379)
 
-- **When Does Recurrence Become an Algorithm? Convergence Selection in Weight-Tied Looped Transformers**. [![arXiv](https://img.shields.io/badge/arXiv-2607.20594-b31b1b.svg)](https://arxiv.org/abs/2607.20594)
-
 - **LOTUS**: "Bridging the Gap Between Latent and Explicit Reasoning with Looped Transformers". [![arXiv](https://img.shields.io/badge/arXiv-2606.31779-b31b1b.svg)](https://arxiv.org/abs/2606.31779) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://yingfan-bot.github.io/lotus/) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/yingfan-bot/lotus) [![HuggingFace](https://img.shields.io/badge/HuggingFace-Models-yellow.svg)](https://huggingface.co/collections/yingfanbot/looped-padded)
 
 - **A Mechanistic Analysis of Looped Reasoning Language Models**. [![arXiv](https://img.shields.io/badge/arXiv-2604.11791-b31b1b.svg)](https://arxiv.org/abs/2604.11791)
 
 - **Loop, Think, & Generalize: Implicit Reasoning in Recurrent-Depth Transformers**. [![arXiv](https://img.shields.io/badge/arXiv-2604.07822-b31b1b.svg)](https://arxiv.org/abs/2604.07822) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/OSU-NLP-Group/Loop-Think-Generalize)
-
-- **Thinking Deeper, Not Longer: Depth-Recurrent Transformers for Compositional Generalization**. [![arXiv](https://img.shields.io/badge/arXiv-2603.21676-b31b1b.svg)](https://arxiv.org/abs/2603.21676)
 
 - **Thinking in Latents: Adaptive Anchor Refinement for Implicit Reasoning in LLMs**. [![arXiv](https://img.shields.io/badge/arXiv-2603.15051-b31b1b.svg)](https://arxiv.org/abs/2603.15051) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=fyWD8DDPKE)
 - **Thinking into the Future: Latent Lookahead Training for Transformers**. [![arXiv](https://img.shields.io/badge/arXiv-2603.20219-b31b1b.svg)](https://arxiv.org/abs/2603.20219) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=6eAZXd2Rei) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://machinelearning.apple.com/research/latent-lookahead)
@@ -158,8 +162,6 @@ Language models that reuse internal computation (e.g., via loops or recurrent de
 #### Earlier
 
 - **Coconut**: "Training Large Language Models to Reason in a Continuous Latent Space". [![arXiv](https://img.shields.io/badge/arXiv-2412.06769-b31b1b.svg)](https://arxiv.org/abs/2412.06769) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=Itxz7S4Ip3) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/facebookresearch/coconut)
-- **Looped Transformers for Length Generalization**. [![arXiv](https://img.shields.io/badge/arXiv-2409.15647-b31b1b.svg)](https://arxiv.org/abs/2409.15647) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/UW-Madison-Lee-Lab/looped-tf) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=2edigk8yoU) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://sites.google.com/wisc.edu/looped-transformers-for-lengen/home)
-- **Looped Transformers are Better at Learning Learning Algorithms**. [![arXiv](https://img.shields.io/badge/arXiv-2311.12424-b31b1b.svg)](https://arxiv.org/abs/2311.12424) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/Leiay/looped_transformer) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=HHbRxoDTxE)
 - **CoTFormer**: "A Chain-of-Thought Driven Architecture with Budget-Adaptive Computation Cost at Inference". [![arXiv](https://img.shields.io/badge/arXiv-2310.10845-b31b1b.svg)](https://arxiv.org/abs/2310.10845) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=7igPXQFupX) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/epfml/CoTFormer)
 ### 🦾 Vision-Language-Action Models
 
