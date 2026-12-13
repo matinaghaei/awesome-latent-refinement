@@ -108,7 +108,7 @@ Architectures explicitly designed to perform reasoning through iterative latent-
 - **Can You Learn an Algorithm? Generalizing from Easy to Hard Problems with Recurrent Networks**. [![arXiv](https://img.shields.io/badge/arXiv-2106.04537-b31b1b.svg)](https://arxiv.org/abs/2106.04537) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=Tsp2PL7-GQ) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/aks2203/deep-thinking)
 ### 🔁 Looped Language Models
 
-Language models that reuse internal computation (e.g., via loops or recurrent depth) to iteratively refine latent representations.
+Language models that reason by repeatedly updating or extending latent states, such as by looping layers or feeding hidden states back as inputs.
 
 #### 2026
 
