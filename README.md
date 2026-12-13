@@ -221,9 +221,7 @@ A paper is included only if it satisfies all of the following:
 
 1. **Iterative refinement of latent state** at inference time
 2. **Shared or recurrent computation** across refinement steps
-3. **Empirical evidence that additional internal computation at inference can improve task performance**
-
-Evidence can come from varying the inference budget of one trained model or from comparing otherwise similar models trained and evaluated with different inference budgets.
+3. **Additional internal computation at inference can improve performance.**
 
 ---
 
