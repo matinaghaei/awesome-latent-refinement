@@ -93,8 +93,6 @@ Architectures explicitly designed to perform reasoning through iterative latent-
 
 - **HRM**: "Hierarchical Reasoning Model". [![arXiv](https://img.shields.io/badge/arXiv-2506.21734-b31b1b.svg)](https://arxiv.org/abs/2506.21734) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/sapientinc/HRM)
 
-- **LaDiR**: "Latent Diffusion Enhances LLMs for Text Reasoning". [![arXiv](https://img.shields.io/badge/arXiv-2510.04573-b31b1b.svg)](https://arxiv.org/abs/2510.04573) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=z5cPEZ4n6i) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://machinelearning.apple.com/research/ladir) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/mk322/LaDiR) [![HuggingFace](https://img.shields.io/badge/HuggingFace-Code--8B-yellow.svg)](https://huggingface.co/mk322/LaDiR-Code-8B) [![HuggingFace](https://img.shields.io/badge/HuggingFace-Countdown--4-yellow.svg)](https://huggingface.co/mk322/LaDiR-CD4)
-
 #### Earlier
 
 - **End-to-end Algorithm Synthesis with Recurrent Networks: Logical Extrapolation Without Overthinking**. [![arXiv](https://img.shields.io/badge/arXiv-2202.05826-b31b1b.svg)](https://arxiv.org/abs/2202.05826) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=PPjSKy40XUB) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/aks2203/deep-thinking)
@@ -148,6 +146,8 @@ Language models that reuse internal computation (e.g., via loops or recurrent de
 - **Efficient Parallel Samplers for Recurrent-Depth Models and Their Connection to Diffusion Language Models**. [![arXiv](https://img.shields.io/badge/arXiv-2510.14961-b31b1b.svg)](https://arxiv.org/abs/2510.14961) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=z62rRFnNaX) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/seal-rg/recurrent-pretraining)
 
 - **Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts**. [![arXiv](https://img.shields.io/badge/arXiv-2510.07358-b31b1b.svg)](https://arxiv.org/abs/2510.07358) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=jBSye8M3FQ)
+
+- **LaDiR**: "Latent Diffusion Enhances LLMs for Text Reasoning". [![arXiv](https://img.shields.io/badge/arXiv-2510.04573-b31b1b.svg)](https://arxiv.org/abs/2510.04573) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=z5cPEZ4n6i) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://machinelearning.apple.com/research/ladir) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/mk322/LaDiR) [![HuggingFace](https://img.shields.io/badge/HuggingFace-Code--8B-yellow.svg)](https://huggingface.co/mk322/LaDiR-Code-8B) [![HuggingFace](https://img.shields.io/badge/HuggingFace-Countdown--4-yellow.svg)](https://huggingface.co/mk322/LaDiR-CD4)
 
 - **Reasoning with Latent Thoughts: On the Power of Looped Transformers**. [![arXiv](https://img.shields.io/badge/arXiv-2502.17416-b31b1b.svg)](https://arxiv.org/abs/2502.17416) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=din0lGfZFd)
 
