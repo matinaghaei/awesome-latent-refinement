@@ -27,7 +27,7 @@ New sections or subsections should be added only if they are clearly aligned wit
 
 - **iterative refinement of latent state**
 - **shared or recurrent computation across refinement steps**
-- **improved performance with additional internal compute**
+- **evidence that additional internal computation at inference can improve performance**
 
 Do not add new sections for loosely related areas.
 
@@ -37,7 +37,9 @@ A paper should be added only if it satisfies all of the following:
 
 1. **Iterative refinement of latent state** at inference time
 2. **Shared or recurrent computation** across refinement steps
-3. **Performance improves with additional internal compute**
+3. **Empirical evidence that additional internal computation at inference can improve task performance**
+
+Evidence can come from varying the inference budget of one trained model or from comparing otherwise similar models trained and evaluated with different inference budgets.
 
 ## 🕰️ Ordering
 
