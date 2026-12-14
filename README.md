@@ -31,11 +31,11 @@
 ## 🧠 Overview
 
 - [🎯 Aim of the Project](#-aim-of-the-project)
-- [🧬 Supervised Latent Refinement](#-supervised-latent-refinement)
+- [🧬 Reasoning Models](#-reasoning-models)
   - [🧠 Dedicated Reasoners](#-dedicated-reasoners)
   - [🔁 Looped Language Models](#-looped-language-models)
+- [🎮 Interactive Agents](#-interactive-agents)
   - [🦾 Vision-Language-Action Models](#-vision-language-action-models)
-- [🎮 Reinforcement-Learned Latent Refinement](#-reinforcement-learned-latent-refinement)
   - [🗺️ Model-Free Planning](#️-model-free-planning)
   - [♻️ Recurrent Reasoning Agents](#-recurrent-reasoning-agents)
   - [⏱️ Compute in RL](#-compute-in-rl)
@@ -56,9 +56,9 @@ We organize papers by the kinds of models and agents they study, and link to cod
 
 ---
 
-## 🧬 Supervised Latent Refinement
+## 🧬 Reasoning Models
 
-Models that learn to perform **iterative updates over latent state** for reasoning tasks.
+Models that repeatedly update or extend latent states to solve a task.
 
 ### 🧠 Dedicated Reasoners
 
@@ -160,26 +160,25 @@ Language models that reason by repeatedly updating or extending latent states, s
 
 - **Coconut**: "Training Large Language Models to Reason in a Continuous Latent Space". [![arXiv](https://img.shields.io/badge/arXiv-2412.06769-b31b1b.svg)](https://arxiv.org/abs/2412.06769) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=Itxz7S4Ip3) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/facebookresearch/coconut)
 - **CoTFormer**: "A Chain-of-Thought Driven Architecture with Budget-Adaptive Computation Cost at Inference". [![arXiv](https://img.shields.io/badge/arXiv-2310.10845-b31b1b.svg)](https://arxiv.org/abs/2310.10845) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=7igPXQFupX) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/epfml/CoTFormer)
-### 🦾 Vision-Language-Action Models
-
-Vision-language-action systems that use latent iterative refinement instead of explicit tokenized reasoning.
-
-- **LoopVLA**: "Learning Sufficiency in Recurrent Refinement for Vision-Language-Action Models". [![arXiv](https://img.shields.io/badge/arXiv-2605.09948-b31b1b.svg)](https://arxiv.org/abs/2605.09948)
-
-- **RD-VLA**: "Recurrent-Depth VLA: Implicit Test-Time Compute Scaling of Vision-Language-Action Models via Latent Iterative Reasoning". [![arXiv](https://img.shields.io/badge/arXiv-2602.07845-b31b1b.svg)](https://arxiv.org/abs/2602.07845) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=hsIm52gD9p) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://rd-vla.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/rd-vla/rd-vla)
-### 🚫 Excluded (Supervised)
+### 🚫 Excluded (Reasoning Models)
 
 - text-based self-refinement methods
-- branching or search-based reasoning
 - diffusion or generative latent refinement not used for reasoning
 - standard feedforward transformers without iterative computation
 
 ---
 
-## 🎮 Reinforcement-Learned Latent Refinement
+## 🎮 Interactive Agents
 
-Agents that develop **iterative latent computation** through interaction and reward.
+Agents that use iterative latent computation to decide how to act in an environment.
 
+### 🦾 Vision-Language-Action Models
+
+Vision-language-action systems that use iterative latent computation to choose actions.
+
+- **LoopVLA**: "Learning Sufficiency in Recurrent Refinement for Vision-Language-Action Models". [![arXiv](https://img.shields.io/badge/arXiv-2605.09948-b31b1b.svg)](https://arxiv.org/abs/2605.09948)
+
+- **RD-VLA**: "Recurrent-Depth VLA: Implicit Test-Time Compute Scaling of Vision-Language-Action Models via Latent Iterative Reasoning". [![arXiv](https://img.shields.io/badge/arXiv-2602.07845-b31b1b.svg)](https://arxiv.org/abs/2602.07845) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=hsIm52gD9p) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://rd-vla.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/rd-vla/rd-vla)
 ### 🗺️ Model-Free Planning
 
 Recurrent agents that exhibit planning-like behavior through internal latent computation without explicit world models.
@@ -200,15 +199,15 @@ Agents trained with reinforcement learning that develop reusable latent reasonin
 
 ### ⏱️ Compute in RL
 
-Work studying how increased internal computation improves reinforcement learning performance and generalization.
+Studies of how internal compute affects agent performance and generalization.
 
 - **AIC**: "Learning When to Think: Adaptive Internal Computation for Reinforcement Learning". [![arXiv](https://img.shields.io/badge/arXiv-2611.10822-b31b1b.svg)](https://arxiv.org/abs/2611.10822)
 
 - **On the Role of Iterative Computation in Reinforcement Learning**. [![arXiv](https://img.shields.io/badge/arXiv-2602.05999-b31b1b.svg)](https://arxiv.org/abs/2602.05999) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://rajghugare19.github.io/computation-rl/index.html)
-### 🚫 Excluded (RL)
+### 🚫 Excluded (Interactive Agents)
 
 - model-based RL relying on explicit planning over learned world models
-- tree search methods such as MCTS
+- External tree search over environment actions (e.g., MCTS).
 - policies without iterative internal computation
 - latent world models used purely for simulation
 
@@ -218,9 +217,11 @@ Work studying how increased internal computation improves reinforcement learning
 
 A paper is included only if it satisfies all of the following:
 
-1. **Iterative refinement of latent state** at inference time
+1. **Repeatedly updates or extends latent state at inference time.**
 2. **Shared or recurrent computation** across refinement steps
 3. **Additional internal computation at inference can improve performance.**
+
+Search over latent reasoning trajectories is in scope; sampling or reranking text outputs alone is not.
 
 ---
 
@@ -255,11 +256,7 @@ Contributions are very welcome!
 
 If you know of a paper, project, implementation, or related resource that fits the scope of this repository, feel free to open a pull request or issue.
 
-This list is intended to stay focused, so suggested additions should match the core idea:
-
-1. **Iterative refinement of latent state** at inference time
-2. **Shared or recurrent computation** across refinement steps
-3. **Performance improves with additional inference-time compute**
+Please check the [inclusion criteria](#-inclusion-criteria) before suggesting additions.
 
 If you are unsure whether something belongs, opening an issue for discussion is completely fine.
 
