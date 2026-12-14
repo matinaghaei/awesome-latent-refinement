@@ -48,11 +48,11 @@
 
 ## 🎯 Aim of the Project
 
-A model can spend more time reasoning without turning every intermediate step into text. It can revisit a hidden state, append new latent thoughts, or explore several trajectories through latent space before producing an answer or choosing an action. These computations can also work alongside visible reasoning.
+A person can picture an object from another angle without describing the rotation in words. That offers a useful analogy for model reasoning: what could a model do if it didn’t have to turn every intermediate step into an output token? Working directly with internal representations might let it keep several interpretations open or revise connected parts of a solution together, while still using language when it helps.
 
-This repository brings together work on these ideas across dedicated reasoners, language models, and interactive agents. The same question comes up in very different settings: can a model revise a partial solution, work through a multistep problem, or plan its next action by reusing computation at inference time? Taking more steps on one trajectory, exploring more trajectories, and deciding when to stop are different ways of using a compute budget.
+The papers in this list explore what models can do with extra computation before they answer or act. A puzzle solver can hold a partial solution in its hidden state and revise it as new conflicts become apparent. A language model can build on earlier latent thoughts or explore several possible lines of reasoning. An agent can plan implicitly: it might work out how to move a box without trapping it in a corner, even though it outputs only its next move.
 
-We organize papers by the kinds of models and agents they study, and link to code, checkpoints, and other artifacts when available. The goal is to give readers a starting point for exploring how iterative latent computation is used across reasoning and planning.
+The repository organizes this work by the kinds of models and agents it studies and links to code, checkpoints, and other artifacts when available.
 
 ---
 
