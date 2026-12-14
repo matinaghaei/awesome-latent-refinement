@@ -222,7 +222,7 @@ Papers on this list generally meet the following criteria:
 
 1. **Repeatedly updates or extends latent state at inference time.**
 2. **Shared or recurrent computation** across refinement steps
-3. **Performance improves with additional inference-time compute**
+3. **Performance improves with additional internal compute**
 
 ---
 
