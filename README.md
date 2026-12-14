@@ -218,11 +218,11 @@ Studies of how internal compute affects agent performance and generalization.
 
 ## 🔒 Inclusion Criteria
 
-A paper is included only if it satisfies all of the following:
+Papers on this list generally meet the following criteria:
 
 1. **Repeatedly updates or extends latent state at inference time.**
 2. **Shared or recurrent computation** across refinement steps
-3. **Additional internal computation at inference can improve performance.**
+3. **Performance improves with additional inference-time compute**
 
 ---
 
