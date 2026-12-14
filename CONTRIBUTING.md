@@ -23,21 +23,13 @@ Use only the badges that apply.
 
 ## 🧩 Adding New Sections
 
-New sections or subsections should be added only if they are clearly aligned with the repository’s core concept:
-
-- **iterative refinement of latent state**
-- **shared or recurrent computation across refinement steps**
-- **potential performance gains from additional internal computation at inference**
+New sections or subsections should align with the repository’s [inclusion criteria](./README.md#-inclusion-criteria).
 
 Do not add new sections for loosely related areas.
 
 ## 🔒 Inclusion Criteria
 
-A paper should be added only if it satisfies all of the following:
-
-1. **Iterative refinement of latent state** at inference time
-2. **Shared or recurrent computation** across refinement steps
-3. **Additional internal computation at inference can improve performance.**
+See the [inclusion criteria in the README](./README.md#-inclusion-criteria).
 
 ## 🕰️ Ordering
 
