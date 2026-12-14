@@ -48,14 +48,11 @@
 
 ## 🎯 Aim of the Project
 
-Latent refinement has recently emerged across both supervised reasoning and reinforcement learning. In these systems, performance improves not by producing explicit intermediate outputs, but by repeatedly updating internal representations using shared or recurrent computation.
+A model can spend more time reasoning without turning every intermediate step into text. It can revisit a hidden state, append new latent thoughts, or explore several trajectories through latent space before producing an answer or choosing an action. These computations can also work alongside visible reasoning.
 
-This repository aims to:
+This repository brings together work on these ideas across dedicated reasoners, language models, and interactive agents. The same question comes up in very different settings: can a model revise a partial solution, work through a multistep problem, or plan its next action by reusing computation at inference time? Taking more steps on one trajectory, exploring more trajectories, and deciding when to stop are different ways of using a compute budget.
 
-- organize research on **iterative refinement of latent state**
-- highlight the connection between **supervised reasoning** and **reinforcement-learned planning**
-- track systems where **additional inference-time compute improves performance**
-- provide a focused, high-signal resource for researchers interested in latent iterative computation
+We organize papers by the kinds of models and agents they study, and link to code, checkpoints, and other artifacts when available. The goal is to give readers a starting point for exploring how iterative latent computation is used across reasoning and planning.
 
 ---
 
