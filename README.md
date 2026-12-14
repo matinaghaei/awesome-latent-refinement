@@ -163,6 +163,7 @@ Language models that reason by repeatedly updating or extending latent states, s
 ### 🚫 Excluded (Reasoning Models)
 
 - text-based self-refinement methods
+- branching or search over text outputs alone, including sampling or reranking
 - diffusion or generative latent refinement not used for reasoning
 - standard feedforward transformers without iterative computation
 
@@ -220,8 +221,6 @@ A paper is included only if it satisfies all of the following:
 1. **Repeatedly updates or extends latent state at inference time.**
 2. **Shared or recurrent computation** across refinement steps
 3. **Additional internal computation at inference can improve performance.**
-
-Search over latent reasoning trajectories is in scope; sampling or reranking text outputs alone is not.
 
 ---
 
