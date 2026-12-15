@@ -37,7 +37,6 @@
 - [🎮 Interactive Agents](#-interactive-agents)
   - [🦾 Vision-Language-Action Models](#-vision-language-action-models)
   - [🗺️ Model-Free Planning](#️-model-free-planning)
-  - [♻️ Recurrent Reasoning Agents](#-recurrent-reasoning-agents)
   - [⏱️ Compute in RL](#-compute-in-rl)
 - [🔒 Inclusion Criteria](#-inclusion-criteria)
 - [🔗 Related Awesome Lists](#-related-awesome-lists)
@@ -208,7 +207,9 @@ Vision-language-action systems that use iterative latent computation to choose a
 - **RD-VLA**: "Recurrent-Depth VLA: Implicit Test-Time Compute Scaling of Vision-Language-Action Models via Latent Iterative Reasoning". [![arXiv](https://img.shields.io/badge/arXiv-2602.07845-b31b1b.svg)](https://arxiv.org/abs/2602.07845) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=hsIm52gD9p) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://rd-vla.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/rd-vla/rd-vla)
 ### 🗺️ Model-Free Planning
 
-Recurrent agents that exhibit planning-like behavior through internal latent computation without explicit world models.
+Agents trained with reinforcement learning that exhibit planning-like behavior through iterative latent computation, without an explicit world model.
+
+- **HRM-Agent**: "HRM-Agent: Training a recurrent reasoning model in dynamic environments using reinforcement learning". [![arXiv](https://img.shields.io/badge/arXiv-2510.22832-b31b1b.svg)](https://arxiv.org/abs/2510.22832)
 
 - **Path Channels and Plan Extension Kernels: a Mechanistic Description of Planning in a Sokoban RNN**. [![arXiv](https://img.shields.io/badge/arXiv-2506.10138-b31b1b.svg)](https://arxiv.org/abs/2506.10138) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=aAshH4kQ1v) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/AlignmentResearch/learned-planner)
 
@@ -217,12 +218,6 @@ Recurrent agents that exhibit planning-like behavior through internal latent com
 - **Planning in a recurrent neural network that plays Sokoban**. [![arXiv](https://img.shields.io/badge/arXiv-2407.15421-b31b1b.svg)](https://arxiv.org/abs/2407.15421) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=ORxjH9kTp8) [![Code](https://img.shields.io/badge/Code-Analysis-green.svg)](https://github.com/AlignmentResearch/learned-planner) [![Code](https://img.shields.io/badge/Code-Training-green.svg)](https://github.com/AlignmentResearch/train-learned-planner) [![HuggingFace](https://img.shields.io/badge/HuggingFace-Models-yellow.svg)](https://huggingface.co/AlignmentResearch/learned-planner)
 
 - **An Investigation of Model-Free Planning**. [![arXiv](https://img.shields.io/badge/arXiv-1901.03559-b31b1b.svg)](https://arxiv.org/abs/1901.03559) [![Code](https://img.shields.io/badge/Code-Boxoban-green.svg)](https://github.com/google-deepmind/boxoban-levels) [![Paper](https://img.shields.io/badge/Paper-PMLR-blue.svg)](https://proceedings.mlr.press/v97/guez19a.html) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://sites.google.com/view/modelfreeplanning/home)
-
-### ♻️ Recurrent Reasoning Agents
-
-Agents trained with reinforcement learning that develop reusable latent reasoning dynamics across environment interactions.
-
-- **HRM-Agent**: "HRM-Agent: Training a recurrent reasoning model in dynamic environments using reinforcement learning". [![arXiv](https://img.shields.io/badge/arXiv-2510.22832-b31b1b.svg)](https://arxiv.org/abs/2510.22832)
 
 ### ⏱️ Compute in RL
 
