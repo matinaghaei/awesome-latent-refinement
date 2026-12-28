@@ -93,7 +93,7 @@ Architectures explicitly designed to perform reasoning through iterative latent-
 
 - **BDH-CQ**: "In-Context Learning with Recurrent Latent Reasoning". [![arXiv](https://img.shields.io/badge/arXiv-2608.09888-b31b1b.svg)](https://arxiv.org/abs/2608.09888) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://pathway.com/research/bdh-explainer/conclusion)
 
-- **When Does Recurrence Become an Algorithm? Convergence Selection in Weight-Tied Looped Transformers**. [![arXiv](https://img.shields.io/badge/arXiv-2607.20594-b31b1b.svg)](https://arxiv.org/abs/2607.20594)
+- **When Does Recurrence Become an Algorithm? Convergence Selection in Weight-Tied Looped Transformers**. [![arXiv](https://img.shields.io/badge/arXiv-2607.20594-b31b1b.svg)](https://arxiv.org/abs/2607.20594) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://recurrence.stonezhang.com/) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/tongmd/recurrent-circuits)
 
 - **FPRM**: "Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers". [![arXiv](https://img.shields.io/badge/arXiv-2606.18206-b31b1b.svg)](https://arxiv.org/abs/2606.18206) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=s66nL9PEw1) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/nilskiKonjIzDunava/fprm)
 
@@ -119,6 +119,10 @@ Architectures explicitly designed to perform reasoning through iterative latent-
 
 #### Earlier
 
+- **On the Role of Depth and Looping for In-Context Learning with Task Diversity**. [![arXiv](https://img.shields.io/badge/arXiv-2410.21698-b31b1b.svg)](https://arxiv.org/abs/2410.21698)
+
+- **Can Looped Transformers Learn to Implement Multi-step Gradient Descent for In-context Learning?**. [![arXiv](https://img.shields.io/badge/arXiv-2410.08292-b31b1b.svg)](https://arxiv.org/abs/2410.08292) [![Paper](https://img.shields.io/badge/Paper-PMLR-blue.svg)](https://proceedings.mlr.press/v235/gatmiry24b.html)
+
 - **On Logical Extrapolation for Mazes with Recurrent and Implicit Networks**. [![arXiv](https://img.shields.io/badge/arXiv-2410.03020-b31b1b.svg)](https://arxiv.org/abs/2410.03020) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/mines-opt-ml/maze-extrapolation)
 
 - **Looped Transformers for Length Generalization**. [![arXiv](https://img.shields.io/badge/arXiv-2409.15647-b31b1b.svg)](https://arxiv.org/abs/2409.15647) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/UW-Madison-Lee-Lab/looped-tf) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=2edigk8yoU) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://sites.google.com/wisc.edu/looped-transformers-for-lengen/home)
@@ -135,6 +139,10 @@ Architectures explicitly designed to perform reasoning through iterative latent-
 Language models that reason by repeatedly updating or extending latent states, such as by looping layers or feeding hidden states back as inputs.
 
 #### 2026
+
+- **Marlin**: "Recurrent KV Memory for Looped Language Models". [![arXiv](https://img.shields.io/badge/arXiv-2612.39723-b31b1b.svg)](https://arxiv.org/abs/2612.39723)
+
+- **Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?**. [![arXiv](https://img.shields.io/badge/arXiv-2612.38583-b31b1b.svg)](https://arxiv.org/abs/2612.38583) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/smart-pigsy/reversal-blocking-cot) [![Website](https://img.shields.io/badge/Website-Weights-blue.svg)](https://github.com/smart-pigsy/reversal-blocking-cot/tree/main/weights) [![Website](https://img.shields.io/badge/Website-Data-blue.svg)](https://github.com/smart-pigsy/reversal-blocking-cot/tree/main/data)
 
 - **Post-Training Loops Do Work in Hybrid LLMs**. [![arXiv](https://img.shields.io/badge/arXiv-2612.36244-b31b1b.svg)](https://arxiv.org/abs/2612.36244)
 
@@ -199,6 +207,8 @@ Language models that reason by repeatedly updating or extending latent states, s
 - **DiscoLoop**: "Looping Discrete Embeddings and Continuous Hidden States for Multi-hop Reasoning". [![arXiv](https://img.shields.io/badge/arXiv-2607.00341-b31b1b.svg)](https://arxiv.org/abs/2607.00341) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://hengyuf.github.io/discoloop/)
 
 - **LOTUS**: "Bridging the Gap Between Latent and Explicit Reasoning with Looped Transformers". [![arXiv](https://img.shields.io/badge/arXiv-2606.31779-b31b1b.svg)](https://arxiv.org/abs/2606.31779) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://yingfan-bot.github.io/lotus/) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/yingfan-bot/lotus) [![HuggingFace](https://img.shields.io/badge/HuggingFace-Models-yellow.svg)](https://huggingface.co/collections/yingfanbot/looped-padded)
+
+- **TYLER**: "Typed Latent Reasoning for Language Models: When to Think, What to Compute, and How Much to Allocate". [![arXiv](https://img.shields.io/badge/arXiv-2606.16360-b31b1b.svg)](https://arxiv.org/abs/2606.16360) [![Paper](https://img.shields.io/badge/Paper-ACL-blue.svg)](https://aclanthology.org/2026.emnlp-main.2004/) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://typed-latent-reasoning.github.io/)
 
 - **Some Tokens Think, Others Remember: Separating Compute and Capacity in LLMs**. [![arXiv](https://img.shields.io/badge/arXiv-2605.30202-b31b1b.svg)](https://arxiv.org/abs/2605.30202v2)
 
