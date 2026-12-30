@@ -142,6 +142,8 @@ Language models that reason by repeatedly updating or extending latent states, s
 
 #### 2026
 
+- **U-Loop**: "Rethinking Recurrent Computation in Looped Transformers". [![arXiv](https://img.shields.io/badge/arXiv-2612.41726-b31b1b.svg)](https://arxiv.org/abs/2612.41726)
+
 - **Marlin**: "Recurrent KV Memory for Looped Language Models". [![arXiv](https://img.shields.io/badge/arXiv-2612.39723-b31b1b.svg)](https://arxiv.org/abs/2612.39723)
 
 - **Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?**. [![arXiv](https://img.shields.io/badge/arXiv-2612.38583-b31b1b.svg)](https://arxiv.org/abs/2612.38583) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/smart-pigsy/reversal-blocking-cot) [![Website](https://img.shields.io/badge/Website-Weights-blue.svg)](https://github.com/smart-pigsy/reversal-blocking-cot/tree/main/weights) [![Website](https://img.shields.io/badge/Website-Data-blue.svg)](https://github.com/smart-pigsy/reversal-blocking-cot/tree/main/data)
@@ -164,9 +166,11 @@ Language models that reason by repeatedly updating or extending latent states, s
 
 - **Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models**. [![arXiv](https://img.shields.io/badge/arXiv-2612.04683-b31b1b.svg)](https://arxiv.org/abs/2612.04683)
 
-- **Recurloop**: "Recurloop Transformer: Superposition Across Depth and Tokens". [![arXiv](https://img.shields.io/badge/arXiv-2612.03907-b31b1b.svg)](https://arxiv.org/abs/2612.03907) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/zgcagi/Recurloop) [![HuggingFace](https://img.shields.io/badge/HuggingFace-Models-yellow.svg)](https://huggingface.co/collections/zgcagi/recurloop)
+- **Recurloop**: "Recurloop Transformer: Superposition Across Depth and Tokens". [![arXiv](https://img.shields.io/badge/arXiv-2612.03907-b31b1b.svg)](https://arxiv.org/abs/2612.03907) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/zgcagi/Recurloop) [![HuggingFace](https://img.shields.io/badge/HuggingFace-Models-yellow.svg)](https://huggingface.co/collections/zgcagi/recurloop) [![Website](https://img.shields.io/badge/Website-Data-blue.svg)](https://huggingface.co/datasets/zgcagi/ZGCM-Recurloop-Data)
 
 - **Shallow Training, Deep Gains: Scaling Reward Fine-Tuning Across Depths in Looped Models**. [![arXiv](https://img.shields.io/badge/arXiv-2612.03067-b31b1b.svg)](https://arxiv.org/abs/2612.03067) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://doczbs.github.io/ShallowTraining/) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/DocZbs/ShallowTraining)
+
+- **ELP**: "Evolving Loop Programs: Discovering How Frozen Transformers Should Loop". [![arXiv](https://img.shields.io/badge/arXiv-2611.41108-b31b1b.svg)](https://arxiv.org/abs/2611.41108) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://hulab.page/elp_page/) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/vibe-hust/elp_code)
 
 - **VLoop**: "Thinking Deeper, Not Longer: Adaptive Looped Latent Reasoning for Video". [![arXiv](https://img.shields.io/badge/arXiv-2611.40542-b31b1b.svg)](https://arxiv.org/abs/2611.40542) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://vision.cs.utexas.edu/projects/vloop/) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/jbistanbul/vloop) [![HuggingFace](https://img.shields.io/badge/HuggingFace-7B-yellow.svg)](https://huggingface.co/jbistanbul/VLoop-7B) [![HuggingFace](https://img.shields.io/badge/HuggingFace-8B-yellow.svg)](https://huggingface.co/jbistanbul/VLoop-8B)
 
@@ -194,9 +198,13 @@ Language models that reason by repeatedly updating or extending latent states, s
 
 - **There Is No Free Loop: When Does Looping a Trained Model Pay for Its Inference Compute?**. [![arXiv](https://img.shields.io/badge/arXiv-2610.42030-b31b1b.svg)](https://arxiv.org/abs/2610.42030) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://www.microsoft.com/en-us/research/publication/there-is-no-free-loop-when-does-looping-a-trained-model-pay-for-its-inference-compute/)
 
+- **How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference**. [![arXiv](https://img.shields.io/badge/arXiv-2610.40325-b31b1b.svg)](https://arxiv.org/abs/2610.40325)
+
 - **Cross-Loop Query Handoff: How Later Loops Redirect Two-Hop Retrieval in the Ouro Looped Language Models**. [![arXiv](https://img.shields.io/badge/arXiv-2610.34639-b31b1b.svg)](https://arxiv.org/abs/2610.34639) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/Muuzzziiy/cql-handoff)
 
 - **AsymLoop**: "Asymmetric Looped Transformers: Fixed Global Representations for an Iterative Decoder". [![arXiv](https://img.shields.io/badge/arXiv-2610.28489-b31b1b.svg)](https://arxiv.org/abs/2610.28489) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/forum?id=Uf1hyKjI0d) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://liangchengbupt.github.io/AsymLoop-Project/)
+
+- **UpLoop**: "Upcycling Large Language Models with Gated Loop". [![arXiv](https://img.shields.io/badge/arXiv-2610.25004-b31b1b.svg)](https://arxiv.org/abs/2610.25004)
 
 - **ELR**: "One Model to Loop Them All: Elastic Latent Recurrence for Language Models". [![arXiv](https://img.shields.io/badge/arXiv-2610.12582-b31b1b.svg)](https://arxiv.org/abs/2610.12582)
 
@@ -212,6 +220,8 @@ Language models that reason by repeatedly updating or extending latent states, s
 
 - **What Makes Recurrence Effective in Looped Language Models?**. [![arXiv](https://img.shields.io/badge/arXiv-2609.36636-b31b1b.svg)](https://arxiv.org/abs/2609.36636) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://spherelab.ai/looplm/) [![HuggingFace](https://img.shields.io/badge/HuggingFace-Models-yellow.svg)](https://huggingface.co/collections/Mihara-bot/looplm)
 
+- **Loop Dropout**: "Regularizing Shared Updates in Looped Language Models". [![arXiv](https://img.shields.io/badge/arXiv-2609.34218-b31b1b.svg)](https://arxiv.org/abs/2609.34218) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/NUS-HPC-AI-Lab/loop-dropout)
+
 - **RecurTrace**: "RecurTrace: Adaptive Latent Reasoning with Loop-Time Memory". [![arXiv](https://img.shields.io/badge/arXiv-2609.03379-b31b1b.svg)](https://arxiv.org/abs/2609.03379)
 
 - **MixerLoop**: "Allocating Recurrent Compute in Looped Language Models". [![arXiv](https://img.shields.io/badge/arXiv-2608.18230-b31b1b.svg)](https://arxiv.org/abs/2608.18230) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/ruhai-lin/MixerLoop) [![HuggingFace](https://img.shields.io/badge/HuggingFace-Models-yellow.svg)](https://huggingface.co/ruhai-lin/MixerLoop)
@@ -222,15 +232,23 @@ Language models that reason by repeatedly updating or extending latent states, s
 
 - **LOTUS**: "Bridging the Gap Between Latent and Explicit Reasoning with Looped Transformers". [![arXiv](https://img.shields.io/badge/arXiv-2606.31779-b31b1b.svg)](https://arxiv.org/abs/2606.31779) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://yingfan-bot.github.io/lotus/) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/yingfan-bot/lotus) [![HuggingFace](https://img.shields.io/badge/HuggingFace-Models-yellow.svg)](https://huggingface.co/collections/yingfanbot/looped-padded)
 
+- **LoopCoder-v2**: "Only Loop Once for Efficient Test-Time Computation Scaling". [![arXiv](https://img.shields.io/badge/arXiv-2606.18023-b31b1b.svg)](https://arxiv.org/abs/2606.18023) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://ids-lab-asia.github.io/projects/loopcoder/) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/CSJianYang/LoopCoder) [![HuggingFace](https://img.shields.io/badge/HuggingFace-Model-yellow.svg)](https://huggingface.co/Multilingual-Multimodal-NLP/LoopCoder-V2)
+
+- **Entropy-Gated Latent Recursion**. [![arXiv](https://img.shields.io/badge/arXiv-2606.16620-b31b1b.svg)](https://arxiv.org/abs/2606.16620) [![Paper](https://img.shields.io/badge/Paper-NeurIPS-blue.svg)](https://neurips.cc/virtual/2026/poster/152175)
+
 - **TYLER**: "Typed Latent Reasoning for Language Models: When to Think, What to Compute, and How Much to Allocate". [![arXiv](https://img.shields.io/badge/arXiv-2606.16360-b31b1b.svg)](https://arxiv.org/abs/2606.16360) [![Paper](https://img.shields.io/badge/Paper-ACL-blue.svg)](https://aclanthology.org/2026.emnlp-main.2004/) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://typed-latent-reasoning.github.io/)
 
 - **Some Tokens Think, Others Remember: Separating Compute and Capacity in LLMs**. [![arXiv](https://img.shields.io/badge/arXiv-2605.30202-b31b1b.svg)](https://arxiv.org/abs/2605.30202v2)
 
 - **STARS**: "Stabilizing Recurrent Dynamics for Test-Time Scalable Latent Reasoning in Looped Language Models". [![arXiv](https://img.shields.io/badge/arXiv-2605.26733-b31b1b.svg)](https://arxiv.org/abs/2605.26733) [![Paper](https://img.shields.io/badge/Paper-ICML-blue.svg)](https://proceedings.mlr.press/v306/yang26t.html) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/njuyxw/STARS)
 
+- **Training-Free Looped Transformers**. [![arXiv](https://img.shields.io/badge/arXiv-2605.23872-b31b1b.svg)](https://arxiv.org/abs/2605.23872)
+
 - **LT2: Linear-Time Looped Transformers**. [![arXiv](https://img.shields.io/badge/arXiv-2605.20670-b31b1b.svg)](https://arxiv.org/abs/2605.20670) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/chili-lab/LT2)
 
 - **HRM-Text**: "Efficient Pretraining Beyond Scaling". [![arXiv](https://img.shields.io/badge/arXiv-2605.20613-b31b1b.svg)](https://arxiv.org/abs/2605.20613) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://www.sapient.inc/en/hrm-text) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/sapientinc/HRM-Text) [![Code](https://img.shields.io/badge/Code-Data%20Pipeline-green.svg)](https://github.com/sapientinc/data_io) [![HuggingFace](https://img.shields.io/badge/HuggingFace-1B-yellow.svg)](https://huggingface.co/sapientinc/HRM-Text-1B)
+
+- **LoopUS**: "Recasting Pretrained LLMs into Looped Latent Refinement Models". [![arXiv](https://img.shields.io/badge/arXiv-2605.11011-b31b1b.svg)](https://arxiv.org/abs/2605.11011) [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://thrillcrazyer.github.io/LoopUS) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/Thrillcrazyer/LoopUS) [![HuggingFace](https://img.shields.io/badge/HuggingFace-Models-yellow.svg)](https://huggingface.co/collections/Thrillcrazyer/loopus)
 
 - **Sparse Layers are Critical to Scaling Looped Language Models**. [![arXiv](https://img.shields.io/badge/arXiv-2605.09165-b31b1b.svg)](https://arxiv.org/abs/2605.09165) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/ml-ryanlee/looped-moe-scaling) [![Paper](https://img.shields.io/badge/Paper-NeurIPS-blue.svg)](https://neurips.cc/virtual/2026/poster/148156)
 
